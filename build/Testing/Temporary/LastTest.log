@@ -1,0 +1,29 @@
+Start testing: Nov 04 22:10 AEDT
+----------------------------------------------------------
+1/1 Testing: SensorTests
+1/1 Test: SensorTests
+Command: "/mnt/c/WINDOWS/system32/rover_control/build/runTests"
+Directory: /mnt/c/WINDOWS/system32/rover_control/build
+"SensorTests" start time: Nov 04 22:10 AEDT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/WINDOWS/system32/rover_control/external/googletest/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SensorTest
+[ RUN      ] SensorTest.GeneratesValuesInRange
+[       OK ] SensorTest.GeneratesValuesInRange (0 ms)
+[----------] 1 test from SensorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SensorTests" end time: Nov 04 22:10 AEDT
+"SensorTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 04 22:10 AEDT
